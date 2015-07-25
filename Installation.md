@@ -1,5 +1,9 @@
 ##Frontends
 1. Clonar el repositorio  
+    ```
+    git clone git@github.com:wils0n/multiroom.git
+    ```
+
 2. Ubicarse en la carpeta multiroom/static/lib  y tener instalado
   - Node
   - Bower
