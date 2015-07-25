@@ -1,6 +1,9 @@
 ##Frontends
 1. Clonar el repositorio  
-2. Ubicarse en la carpeta multiroom/static/lib  
+2. Ubicarse en la carpeta multiroom/static/lib  y tener instalado
+  - Node
+  - Bower
+  - Gulp
 3. Ejecutar bower  
     ```
     bower install
